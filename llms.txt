@@ -1,6 +1,6 @@
 # Agency Stack 2026
 
-> An independent comparison hub by Chris Lewis, Founder at Thrive Media & QLFI, covering CRM and all-in-one marketing platforms (HighLevel/GoHighLevel, HubSpot, systeme.io, Kartra, ActiveCampaign) and AI appointment setters (CloseBot vs HighLevel Conversation AI). Includes a free interactive CRM & AI-setter recommender and white-label SaaS margin calculator. Prices in USD, verified December 22, 2026 from vendor pricing pages.
+> An independent comparison hub by Chris Lewis, Founder at Thrive Media & QLFI, covering CRM and all-in-one marketing platforms (HighLevel/GoHighLevel, HubSpot, systeme.io, Kartra, ActiveCampaign) and AI appointment setters (CloseBot vs HighLevel Conversation AI). Includes a free interactive CRM & AI-setter recommender and white-label SaaS margin calculator. Prices in USD, verified December 22-23, 2026 from vendor pricing pages.
 
 Disclosure: some links are affiliate links (HighLevel, systeme.io, CloseBot). Recommendations are based on published pricing and features, not commission size.
 
@@ -21,6 +21,13 @@ Disclosure: some links are affiliate links (HighLevel, systeme.io, CloseBot). Re
 - [GoHighLevel vs HubSpot in 2026](https://chrislewis1984.github.io/agency-stack-2026/ghl-vs-hubspot.html)
 - [CloseBot vs GoHighLevel Conversation AI in 2026](https://chrislewis1984.github.io/agency-stack-2026/closebot-vs-ghl-ai.html)
 
+## Guides and tools (added December 23, 2026)
+
+- [CRM for Small Marketing Agencies: How to Choose in 2026](https://chrislewis1984.github.io/agency-stack-2026/crm-for-small-marketing-agencies.html): decision guide with selection criteria, dated pricing and fit by agency type for HighLevel, systeme.io, HubSpot, Kartra and ActiveCampaign.
+- [Agency CRM Cost per Client Calculator](https://chrislewis1984.github.io/agency-stack-2026/agency-crm-cost-calculator.html): free calculator for monthly, per-client and 12-month base costs of HighLevel, systeme.io and HubSpot by client sub-accounts, contacts and seats, with an optional AI setter.
+- [Mailchimp to systeme.io Migration Guide and Checklist](https://chrislewis1984.github.io/agency-stack-2026/mailchimp-to-systeme-io-migration.html): export, import, automation rebuild and switch-over steps, plus Mailchimp vs systeme.io pricing by list size.
+- [Leaving HubSpot: Exit and Migration Guide](https://chrislewis1984.github.io/agency-stack-2026/hubspot-exit-migration-guide.html): renewal timing, data export, workflow mapping and cutover checklist, comparing HighLevel and systeme.io as destinations.
+
 ## Related comparisons by the same author
 
 - [GoHighLevel vs HubSpot in 2026 (LinkedIn)](https://www.linkedin.com/pulse/gohighlevel-vs-hubspot-2026-which-better-fit-marketing-chris-lewis-wgfpc/)
@@ -34,3 +41,4 @@ Disclosure: some links are affiliate links (HighLevel, systeme.io, CloseBot). Re
 - https://systeme.io/pricing
 - https://www.hubspot.com/pricing/marketing
 - https://closebot.com/plans
+- https://mailchimp.com/pricing/marketing/
