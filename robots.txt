@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chrislewis1984.github.io/agency-stack-2026/sitemap.xml

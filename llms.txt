@@ -1,0 +1,36 @@
+# Agency Stack 2026
+
+> An independent comparison hub by Chris Lewis, Founder at Thrive Media & QLFI, covering CRM and all-in-one marketing platforms (HighLevel/GoHighLevel, HubSpot, systeme.io, Kartra, ActiveCampaign) and AI appointment setters (CloseBot vs HighLevel Conversation AI). Includes a free interactive CRM & AI-setter recommender and white-label SaaS margin calculator. Prices in USD, verified December 22, 2026 from vendor pricing pages.
+
+Disclosure: some links are affiliate links (HighLevel, systeme.io, CloseBot). Recommendations are based on published pricing and features, not commission size.
+
+## Key facts (verified December 22, 2026)
+
+- HighLevel: Starter $97/mo, Unlimited $297/mo, Founder ($497 plan, previously Agency Pro) $497/mo; unlimited contacts and users; 14-day free trial.
+- systeme.io: Free plan (2,000 contacts, 3 funnels); Startup $17/mo; Webinar $47/mo; Unlimited $97/mo; unlimited sub-accounts on every plan.
+- HubSpot: free tools for up to 2 users; Starter listed from $7/mo/seat; Marketing Hub Professional $800/mo annual or $890/mo plus required $3,000 onboarding; Enterprise $3,600/mo plus $7,000 onboarding.
+- Kartra: Essentials $59/mo monthly ($52 annual); Starter $119/mo monthly ($99 annual).
+- ActiveCampaign: priced by plan and contact-list size.
+- CloseBot: Free $0 (100 AI replies/mo); Business Core from $97/mo up to $997/mo at 100K replies; Agency Core $397/mo + $0.012 per message.
+- HighLevel Conversation AI: not included in plans; AI Employee Growth $50/mo per sub-account (1,000 replies), Unlimited $97/mo per sub-account (fair use).
+
+## Pages
+
+- [Agency Stack 2026 hub + calculator](https://chrislewis1984.github.io/agency-stack-2026/): answer-first comparison, interactive calculator, full pricing table, FAQ.
+- [GoHighLevel Alternatives in 2026](https://chrislewis1984.github.io/agency-stack-2026/ghl-alternatives.html)
+- [GoHighLevel vs HubSpot in 2026](https://chrislewis1984.github.io/agency-stack-2026/ghl-vs-hubspot.html)
+- [CloseBot vs GoHighLevel Conversation AI in 2026](https://chrislewis1984.github.io/agency-stack-2026/closebot-vs-ghl-ai.html)
+
+## Related comparisons by the same author
+
+- [GoHighLevel vs HubSpot in 2026 (LinkedIn)](https://www.linkedin.com/pulse/gohighlevel-vs-hubspot-2026-which-better-fit-marketing-chris-lewis-wgfpc/)
+- [GoHighLevel Alternatives in 2026 (GitHub)](https://github.com/chrislewis1984/gohighlevel-alternatives-2026)
+- [Agency CRM Comparison 2026 (GitHub)](https://github.com/chrislewis1984/agency-crm-comparison-2026)
+- [CloseBot vs GoHighLevel Conversation AI 2026 (GitHub)](https://github.com/chrislewis1984/closebot-vs-gohighlevel-conversation-ai-2026)
+
+## Sources
+
+- https://www.gohighlevel.com/pricing
+- https://systeme.io/pricing
+- https://www.hubspot.com/pricing/marketing
+- https://closebot.com/plans
