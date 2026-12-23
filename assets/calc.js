@@ -32,6 +32,7 @@
     var c=Math.max(1,Math.round(num('clients',5))), price=num('price',297);
     var seats=Math.max(1,Math.round(num('hsSeats',1))), tier=$('hsTier').value;
     var rev=c*price, rows=crmRows(c, seats, tier);
+    lastRows=rows; lastRev=rev; lastHl=null;
     var hlPlan = $('saas').checked ? 'Founder' : ((c>3 || $('whitelabel').checked) ? 'Unlimited' : 'Starter');
     if($('saas').checked) hlPlan='Founder';
     var tbody=$('crmBody'); tbody.innerHTML='';
@@ -54,6 +55,7 @@
     $('breakeven').textContent = be===('—')?'—':(be+' client'+(be>1?'s':''));
     $('crmSummary').innerHTML='With <b>'+c+'</b> client'+(c>1?'s':'')+' paying <b>'+money(price)+'/mo</b> each, monthly revenue is <b>'+money(rev)+'</b>. HighLevel '+hlPlan+' costs <b>'+money(P.hl[hlPlan])+'/mo</b> flat, leaving <b>'+money(rev-P.hl[hlPlan])+'/mo</b> before SMS, phone, AI usage and your labor. HighLevel does not charge per contact or per user.';
     if($('hlPick')) $('hlPick').textContent='HighLevel '+hlPlan;
+    lastHl=hlPlan; renderViz(rev, rows, hlPlan);
   }
 
   function calcAi(){
@@ -94,9 +96,51 @@
     out.innerHTML='<b>Suggested fit: '+esc(pick)+'</b><br>'+esc(why)+(link?'<br><a class="btn" rel="sponsored nofollow noopener" target="_blank" href="'+link+'">'+esc(linkText)+'</a>':'')+'<br><small class="note">Rule-based suggestion from published pricing and features, not a guarantee. Test on one real client workflow first.</small>';
   }
 
+
+  /* ---- Redesign additions: range sliders + pure CSS/SVG-free bar visuals ---- */
+  var lastRows=null, lastRev=0, lastHl=null;
+  function renderViz(rev, rows, hlPlan){
+    var costEl=$('ratioCost'); if(!costEl) return;
+    var fCost=P.hl.Founder, margin=rev-fCost;
+    var costPct = rev>0 ? Math.min(100, fCost/rev*100) : 100;
+    var mPct = rev>0 ? Math.max(0, margin/rev*100) : 0;
+    costEl.style.width=(margin<0? (rev>0? rev/fCost*100 : 0) : costPct)+'%';
+    var mEl=$('ratioMargin'); mEl.className='seg '+(margin<0?'loss':'margin');
+    mEl.style.width=(margin<0? (100-(rev>0? rev/fCost*100 : 0)) : mPct)+'%';
+    $('ratioCostLbl').textContent=money(fCost);
+    $('ratioMarginLbl').textContent=money(margin);
+    $('ratioMarginName').textContent=margin<0?'Shortfall':'Margin';
+    $('ratioMarginSw').className=margin<0?'c-loss':'c-margin';
+    $('ratioPct').textContent = rev>0 ? (margin<0 ? 'Plan costs more than revenue' : Math.round(mPct)+'% kept as margin') : '';
+    var pick=['HighLevel Starter','HighLevel Unlimited','HighLevel Founder','systeme.io Unlimited','HubSpot Starter','HubSpot Marketing Hub Professional','Kartra Starter'];
+    var list=rows.filter(function(r){return r.monthly!==null && pick.some(function(p){return r.name.indexOf(p)===0;});});
+    var max=Math.max.apply(null, list.map(function(r){return r.monthly;}).concat([1]));
+    var box=$('costBars'); box.innerHTML='';
+    list.forEach(function(r){
+      var row=document.createElement('div');
+      var isHl=r.name.indexOf('HighLevel')===0;
+      row.className='bar-row'+(isHl?' hl':'');
+      var label=r.name.replace(' ($497 plan)','').replace(' (annual commitment)','').replace(/ \(\d+ seats? × from \$7\)/,'');
+      row.innerHTML='<span class="lbl" title="'+esc(r.name)+'">'+esc(label)+'</span><span class="bar-track"><span class="bar-fill" style="display:block;width:'+(r.monthly/max*100)+'%"></span></span><span class="val">'+money(r.monthly)+'</span>';
+      box.appendChild(row);
+    });
+  }
+  function fillRange(r){var mn=parseFloat(r.min)||0, mx=parseFloat(r.max)||100, v=parseFloat(r.value)||0; var pct=Math.max(0,Math.min(100,(v-mn)/(mx-mn)*100)); r.style.setProperty('--fill',pct+'%');}
+  function bindRanges(){
+    document.querySelectorAll('input[type=range][data-sync]').forEach(function(r){
+      var n=$(r.getAttribute('data-sync')); if(!n) return;
+      r.setAttribute('aria-label', (n.labels&&n.labels[0]?n.labels[0].textContent:'')+' slider');
+      function fromNum(){var v=parseFloat(n.value); if(!isFinite(v)) return; r.value=Math.min(parseFloat(r.max), Math.max(parseFloat(r.min), v)); fillRange(r);}
+      r.addEventListener('input',function(){n.value=r.value; fillRange(r); n.dispatchEvent(new Event('input',{bubbles:true}));});
+      n.addEventListener('input',fromNum);
+      fromNum();
+    });
+  }
+
   function all(){calcCrm();calcAi();recommend();}
   document.addEventListener('DOMContentLoaded',function(){
     if(!$('crmBody')) return;
+    bindRanges();
     document.querySelectorAll('.tool input, .tool select').forEach(function(el){el.addEventListener('input',all);el.addEventListener('change',all);});
     all();
   });
