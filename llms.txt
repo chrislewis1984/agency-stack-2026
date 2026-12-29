@@ -37,8 +37,8 @@ Disclosure: some links are affiliate links (HighLevel, systeme.io, CloseBot). Re
 
 ## Sources
 
-- https://www.gohighlevel.com/pricing
-- https://systeme.io/pricing
+- https://www.gohighlevel.com/pricing?fp_ref=thrive-media
+- https://systeme.io/pricing?sa=sa02894218973b0f47f4ea04bdcbbbc5ec435b3731
 - https://www.hubspot.com/pricing/marketing
-- https://closebot.com/plans
+- https://closebot.com/plans?fpr=chris16
 - https://mailchimp.com/pricing/marketing/
